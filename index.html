@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<title>Volverine</title>
+<meta name="description" content="Records your drives from the reader in your car.">
+<link rel="icon" href="icon.svg">
+<style>
+:root {
+  --page: #f2f4f7; --card: #fff; --ink: #171b21; --quiet: #565f6b; --line: #dde2e9; --link: #1c5fb0; --button: #1c5fb0; --on-button: #fff;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --page: #101318; --card: #1b1f26; --ink: #e5e8ed; --quiet: #a3acb8; --line: #323944; --link: #93bff7; --button: #93bff7; --on-button: #0b2b55; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 17px/1.55 system-ui, sans-serif; }
+main { max-width: 640px; margin: 0 auto; padding: 32px 20px 64px; }
+header { display: flex; align-items: center; gap: 16px; }
+header img { width: 64px; height: 64px; }
+h1 { margin: 0; font-size: 32px; line-height: 1.15; }
+h2 { margin: 48px 0 12px; font-size: 22px; line-height: 1.3; }
+p { margin: 0 0 12px; }
+header p { margin: 4px 0 0; }
+.quiet { color: var(--quiet); }
+.small { font-size: 15px; }
+a { color: var(--link); }
+.button { display: block; margin: 28px 0 10px; padding: 15px 20px; border-radius: 28px; background: var(--button); color: var(--on-button);
+  font-size: 18px; font-weight: 600; text-align: center; text-decoration: none; }
+.button:focus-visible, a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+.shots { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 28px 0 0; }
+.shots img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 18px; }
+ol, ul { margin: 0; padding: 18px 20px 18px 42px; background: var(--card); border-radius: 16px; }
+li + li { margin-top: 12px; }
+li::marker { color: var(--link); font-weight: 600; }
+.warning { padding: 16px 20px; margin-top: 14px; background: var(--card); border: 2px solid #f28c38; border-radius: 16px; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img src="icon.svg" alt="">
+  <div>
+    <h1>Volverine</h1>
+    <p class="quiet">Records your drives from the small reader plugged into your car.</p>
+  </div>
+</header>
+
+<a class="button" href="https://github.com/PabloGracia/get-volverine/releases/latest/download/Volverine.apk">Download for Android</a>
+<p class="quiet small">Version 1.0, 76 MB. For Android 12 or later. Open this page on your phone.</p>
+
+<div class="shots">
+  <img src="trip.jpg" width="450" height="1000" alt="A trip in Volverine, with the route on a map, the distance and the consumption.">
+  <img src="car.jpg" width="450" height="1000" alt="The Car screen while a drive is being recorded, with live values.">
+</div>
+
+<h2>Before you start</h2>
+<p>You need the reader (Vgate iCar Pro 2S), your car and about ten minutes. Keep the car outdoors while the engine runs.</p>
+
+<h2>1. Install the app</h2>
+<ol>
+  <li>Tap <b>Download for Android</b> above. If the browser says the file might be harmful, choose to keep it.</li>
+  <li>Open the downloaded file. Android asks whether your browser may install apps: allow it, go back, and tap <b>Install</b>.</li>
+  <li>Android may warn that it doesn't know the developer. That's right: this app isn't in the store, Pablo made it. Choose to install it anyway.</li>
+</ol>
+
+<h2>2. Connect the reader</h2>
+<ol>
+  <li>Plug the reader into the diagnostic socket under the dashboard, on the driver's side. Start the engine.</li>
+  <li>Open Volverine, tap <b>Connect reader</b> and allow what it asks.</li>
+  <li>Choose <b>IOS-Vlink</b>, even though your phone isn't an iPhone. Don't pair it in the phone's Bluetooth settings.</li>
+  <li>The app scans the car for about ten seconds, and then starts recording.</li>
+</ol>
+
+<h2>3. Let it record by itself</h2>
+<ul>
+  <li>On the first screen, go through <b>Recording with the phone in your pocket</b> until that section is gone.</li>
+  <li>On a Poco, Redmi or Xiaomi, also hold the app's icon, tap <b>App info</b>, and set <b>Battery saver</b> to <b>No restrictions</b>.</li>
+  <li><b>Places</b> are optional. They add maps and town names to your trips. Choose “While using the app” first, then “Allow all the time”.</li>
+</ul>
+
+<h2>Every day</h2>
+<p>Recording starts and stops with the engine, so you don't need to open the app. Afterwards, you say in Trips what was a trip. The app also suggests long ones.</p>
+<p class="warning"><b>Unplug the reader before you lock the car.</b> We don't know yet whether your alarm or battery minds it.</p>
+
+<h2>When something is wrong</h2>
+<p>On the Car screen, tap <b>Report a problem</b>. Write what happened, choose the drives it is about, and share the file with Pablo.</p>
+
+<h2>Updates</h2>
+<p>Come back to this page, download the new version and install it over the old one. <b>Don't uninstall the app first</b>, because that can delete your drives.</p>
+
+<h2>Your data</h2>
+<p>Volverine only reads from the car and never changes anything in it. Your drives stay on your phone unless you share them. With places on, the map service sees which area you look at.</p>
+</main>
+</body>
+</html>
